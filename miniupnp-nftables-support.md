@@ -1,8 +1,8 @@
-**Summary
+## Summary
 Currently miniupnpd is under develop to support nftables which will be replaced with iptables. This wiki contains how to build miniupnpd with nftables code.
 
 
-**How to Build
+## How to Build
 ```shell
 $ cd miniupnp/miniupnpd
 $ make -f Makefile.linux_nft config.h
@@ -47,7 +47,7 @@ table ip filter {
 }
 ```
 
-**Current Status
+## Current Status
 Currently supports following features:
 - Port forwarding 
 - SNAT 
